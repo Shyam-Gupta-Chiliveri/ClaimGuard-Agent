@@ -1,7 +1,7 @@
 # ClaimGuard Agent
 
 **App:** https://shyam-gupta-chiliveri.github.io/ClaimGuard-Agent/  
-**Workflows:** https://github.com/Shyam-Gupta-Chiliveri/ClaimGuard-Agent/tree/main/claimguard/n8n
+**Workflows:** https://n8n-production-5e9af010.up.railway.app
 
 German and European motor-insurance risk, fraud triage, and the four jobs that keep the models honest. The app is public. The workflow site is the n8n instance that runs those jobs; the picture of how the system connects sits on the workflows page.
 
@@ -145,7 +145,7 @@ This folder is the product. Beside it, in the same repository, are `analysis/` (
 
 ## n8n workflows (`n8n/workflows/`)
 
-Open them at https://github.com/Shyam-Gupta-Chiliveri/ClaimGuard-Agent/tree/main/claimguard/n8n
+Open them at https://n8n-production-5e9af010.up.railway.app
 
 1. **Claim intake → triage → investigator alert.** A webhook scores the claim and replies; red or second-look claims get an agent brief, which is sent to the alert channel.
 2. **App events.** The API pushes flagged claims, which are briefed and alerted.

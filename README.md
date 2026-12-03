@@ -1,9 +1,9 @@
 # ClaimGuard Agent
 
 **App:** https://shyam-gupta-chiliveri.github.io/ClaimGuard-Agent/  
-**Workflows:** https://github.com/Shyam-Gupta-Chiliveri/ClaimGuard-Agent/tree/main/claimguard/n8n
+**Workflows:** https://n8n-production-5e9af010.up.railway.app
 
-German and European motor-insurance risk, fraud triage, and the four jobs that keep the models honest. The app is a GitHub Pages site. The workflow files are in the repository.
+German and European motor-insurance risk, fraud triage, and the four jobs that keep the models honest. The app is a GitHub Pages site. The four workflows run on Railway.
 
 ## Skills and tools
 
@@ -82,7 +82,7 @@ Real claim-level data is confidential. The 800 inbox claims are labelled `SIMULA
 
 ## Workflows
 
-https://github.com/Shyam-Gupta-Chiliveri/ClaimGuard-Agent/tree/main/claimguard/n8n
+https://n8n-production-5e9af010.up.railway.app
 
 1. **Claim intake.** A webhook scores the claim. Red or second-look claims get an investigator brief.
 2. **App events.** The API pushes flagged claims.
@@ -103,6 +103,6 @@ cp .env.example .env
 docker compose up -d --build                    # http://localhost
 ```
 
-The running site is https://shyam-gupta-chiliveri.github.io/ClaimGuard-Agent/ and the workflow files are https://github.com/Shyam-Gupta-Chiliveri/ClaimGuard-Agent/tree/main/claimguard/n8n.
+The running site is https://shyam-gupta-chiliveri.github.io/ClaimGuard-Agent/ and the workflows are https://n8n-production-5e9af010.up.railway.app.
 
 The longer product notes, the model gate and the API list are in [claimguard/README.md](claimguard/README.md).
