@@ -1,3 +1,9 @@
+# Retired
+
+The live ClaimGuard desk is https://shyam-gupta-chiliveri.github.io/ClaimGuard-Agent/
+
+This file used to describe a virtual machine. That machine is not the demo.
+
 # Deploy ClaimGuard on Oracle Cloud (Always Free)
 
 OCI **Cloud Shell** is a browser terminal for managing your tenancy. It cannot serve a public website (no inbound ports, and the session times out). Use it to create and reach a **Compute VM**, which runs the stack.

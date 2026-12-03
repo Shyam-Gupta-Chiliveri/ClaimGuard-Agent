@@ -1,9 +1,9 @@
 # ClaimGuard Agent
 
-**App:** https://claimguard.138.2.179.154.sslip.io  
-**Workflows:** https://n8n.138.2.179.154.sslip.io
+**App:** https://shyam-gupta-chiliveri.github.io/ClaimGuard-Agent/  
+**Workflows:** https://github.com/Shyam-Gupta-Chiliveri/ClaimGuard-Agent/tree/main/claimguard/n8n
 
-German and European motor-insurance risk, fraud triage, and the four jobs that keep the models honest. The app is public. The workflow site is the n8n instance that runs those jobs. After sign-in, the workflows page shows how the published statistics, the tables, the two models, the site and the four jobs connect.
+German and European motor-insurance risk, fraud triage, and the four jobs that keep the models honest. The app is a GitHub Pages site. The workflow files are in the repository.
 
 ## Skills and tools
 
@@ -16,7 +16,7 @@ German and European motor-insurance risk, fraud triage, and the four jobs that k
 | Agent | FastAPI tool API, a planner that calls the tools, an offline fallback when no LLM key is set |
 | Interface | HTML, CSS and JavaScript. No framework. ECharts, self-hosted fonts, German and English, light and dark |
 | Automation | n8n: claim intake, app events, weekly drift, daily red-queue digest |
-| Delivery | Docker, Docker Compose, Caddy, Oracle Cloud |
+| Delivery | Docker, Docker Compose, GitHub Pages |
 
 ![Overview](claimguard/docs/screenshots/overview.png)
 
@@ -82,7 +82,7 @@ Real claim-level data is confidential. The 800 inbox claims are labelled `SIMULA
 
 ## Workflows
 
-https://n8n.138.2.179.154.sslip.io
+https://github.com/Shyam-Gupta-Chiliveri/ClaimGuard-Agent/tree/main/claimguard/n8n
 
 1. **Claim intake.** A webhook scores the claim. Red or second-look claims get an investigator brief.
 2. **App events.** The API pushes flagged claims.
@@ -103,6 +103,6 @@ cp .env.example .env
 docker compose up -d --build                    # http://localhost
 ```
 
-The Oracle deploy notes are in [claimguard/docs/DEPLOY_ORACLE.md](claimguard/docs/DEPLOY_ORACLE.md). The running site is https://claimguard.138.2.179.154.sslip.io and the workflows are https://n8n.138.2.179.154.sslip.io.
+The running site is https://shyam-gupta-chiliveri.github.io/ClaimGuard-Agent/ and the workflow files are https://github.com/Shyam-Gupta-Chiliveri/ClaimGuard-Agent/tree/main/claimguard/n8n.
 
 The longer product notes, the model gate and the API list are in [claimguard/README.md](claimguard/README.md).
